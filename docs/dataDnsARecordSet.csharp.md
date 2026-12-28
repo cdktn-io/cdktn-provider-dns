@@ -4,7 +4,9 @@
 
 ### DataDnsARecordSet <a name="DataDnsARecordSet" id="@cdktn/provider-dns.dataDnsARecordSet.DataDnsARecordSet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/a_record_set dns_a_record_set}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/a_record_set | dns_a_record_set}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-dns.dataDnsARecordSet.DataDnsARecordSet.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataDnsARecordSet to impor
 
 The id of the existing DataDnsARecordSet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/a_record_set#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/a_record_set#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -753,7 +755,7 @@ public string Host { get; set; }
 
 Host to look up.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/a_record_set#host DataDnsARecordSet#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/a_record_set#host | DataDnsARecordSet#host}
 
 ---
 

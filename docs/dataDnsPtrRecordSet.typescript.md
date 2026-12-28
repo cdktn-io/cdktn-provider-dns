@@ -4,7 +4,9 @@
 
 ### DataDnsPtrRecordSet <a name="DataDnsPtrRecordSet" id="@cdktn/provider-dns.dataDnsPtrRecordSet.DataDnsPtrRecordSet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/ptr_record_set dns_ptr_record_set}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/ptr_record_set | dns_ptr_record_set}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-dns.dataDnsPtrRecordSet.DataDnsPtrRecordSet.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataDnsPtrRecordSet to imp
 
 The id of the existing DataDnsPtrRecordSet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/ptr_record_set#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/ptr_record_set#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -744,7 +746,7 @@ public readonly ipAddress: string;
 
 IP address to look up.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/ptr_record_set#ip_address DataDnsPtrRecordSet#ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/ptr_record_set#ip_address | DataDnsPtrRecordSet#ip_address}
 
 ---
 
