@@ -4,7 +4,9 @@
 
 ### DnsProvider <a name="DnsProvider" id="@cdktn/provider-dns.provider.DnsProvider"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs dns}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs | dns}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-dns.provider.DnsProvider.Initializer"></a>
 
@@ -50,7 +52,7 @@ Must be unique amongst siblings in the same scope
 
 Alias name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#alias DnsProvider#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#alias | DnsProvider#alias}
 
 ---
 
@@ -60,7 +62,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 update block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#update DnsProvider#update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#update | DnsProvider#update}
 
 ---
 
@@ -287,7 +289,7 @@ The construct id used in the generated config for the DnsProvider to import.
 
 The id of the existing DnsProvider that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -492,7 +494,7 @@ public java.lang.String getAlias();
 
 Alias name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#alias DnsProvider#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#alias | DnsProvider#alias}
 
 ---
 
@@ -506,7 +508,7 @@ public IResolvable|java.util.List<DnsProviderUpdate> getUpdate();
 
 update block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#update DnsProvider#update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#update | DnsProvider#update}
 
 ---
 
@@ -558,7 +560,7 @@ public IResolvable|java.util.List<DnsProviderUpdateGssapi> getGssapi();
 
 gssapi block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#gssapi DnsProvider#gssapi}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#gssapi | DnsProvider#gssapi}
 
 ---
 
@@ -574,7 +576,7 @@ Required if `key_name` is set.
 
 When using TSIG authentication, the algorithm to use for HMAC. Valid values are `hmac-md5`, `hmac-sha1`, `hmac-sha256` or `hmac-sha512`. Value can also be sourced from the DNS_UPDATE_KEYALGORITHM environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#key_algorithm DnsProvider#key_algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#key_algorithm | DnsProvider#key_algorithm}
 
 ---
 
@@ -590,7 +592,7 @@ The name of the TSIG key used to sign the DNS update messages.
 
 Value can also be sourced from the DNS_UPDATE_KEYNAME environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#key_name DnsProvider#key_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#key_name | DnsProvider#key_name}
 
 ---
 
@@ -606,7 +608,7 @@ Required if `key_name` is set A Base64-encoded string containing the shared secr
 
 Value can also be sourced from the DNS_UPDATE_KEYSECRET environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#key_secret DnsProvider#key_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#key_secret | DnsProvider#key_secret}
 
 ---
 
@@ -622,7 +624,7 @@ The target UDP port on the server where updates are sent to.
 
 Defaults to `53`. Value can also be sourced from the DNS_UPDATE_PORT environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#port DnsProvider#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#port | DnsProvider#port}
 
 ---
 
@@ -636,7 +638,7 @@ public java.lang.Boolean|IResolvable getRecursive();
 
 Enable the Recursion Desired (RD) flag on DNS queries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#recursive DnsProvider#recursive}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#recursive | DnsProvider#recursive}
 
 ---
 
@@ -652,7 +654,7 @@ How many times to retry on connection timeout.
 
 Defaults to `3`. Value can also be sourced from the DNS_UPDATE_RETRIES environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#retries DnsProvider#retries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#retries | DnsProvider#retries}
 
 ---
 
@@ -668,7 +670,7 @@ The hostname or IP address of the DNS server to send updates to.
 
 Value can also be sourced from the DNS_UPDATE_SERVER environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#server DnsProvider#server}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#server | DnsProvider#server}
 
 ---
 
@@ -684,7 +686,7 @@ Timeout for DNS queries.
 
 Valid values are durations expressed as `500ms`, etc. or a plain number which is treated as whole seconds. Value can also be sourced from the DNS_UPDATE_TIMEOUT environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#timeout DnsProvider#timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#timeout | DnsProvider#timeout}
 
 ---
 
@@ -700,7 +702,7 @@ Transport to use for DNS queries.
 
 Valid values are `udp`, `udp4`, `udp6`, `tcp`, `tcp4`, or `tcp6`. Any UDP transport will retry automatically with the equivalent TCP transport in the event of a truncated response. Defaults to `udp`. Value can also be sourced from the DNS_UPDATE_TRANSPORT environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#transport DnsProvider#transport}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#transport | DnsProvider#transport}
 
 ---
 
@@ -742,7 +744,7 @@ This or `password` is required if `username` is set, not supported on Windows.
 
 The path to a keytab file containing a key for `username`. Value can also be sourced from the DNS_UPDATE_KEYTAB environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#keytab DnsProvider#keytab}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#keytab | DnsProvider#keytab}
 
 ---
 
@@ -758,7 +760,7 @@ This or `keytab` is required if `username` is set.
 
 The matching password for `username`. Value can also be sourced from the DNS_UPDATE_PASSWORD environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#password DnsProvider#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#password | DnsProvider#password}
 
 ---
 
@@ -772,7 +774,7 @@ public java.lang.String getRealm();
 
 The Kerberos realm or Active Directory domain. Value can also be sourced from the DNS_UPDATE_REALM environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#realm DnsProvider#realm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#realm | DnsProvider#realm}
 
 ---
 
@@ -788,7 +790,7 @@ The name of the user to authenticate as.
 
 If not set the current user session will be used. Value can also be sourced from the DNS_UPDATE_USERNAME environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#username DnsProvider#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs#username | DnsProvider#username}
 
 ---
 

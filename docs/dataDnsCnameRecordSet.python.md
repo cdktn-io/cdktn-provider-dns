@@ -4,7 +4,9 @@
 
 ### DataDnsCnameRecordSet <a name="DataDnsCnameRecordSet" id="@cdktn/provider-dns.dataDnsCnameRecordSet.DataDnsCnameRecordSet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/cname_record_set dns_cname_record_set}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/cname_record_set | dns_cname_record_set}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-dns.dataDnsCnameRecordSet.DataDnsCnameRecordSet.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Host to look up.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/cname_record_set#host DataDnsCnameRecordSet#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/cname_record_set#host | DataDnsCnameRecordSet#host}
 
 ---
 
@@ -528,7 +530,7 @@ The construct id used in the generated config for the DataDnsCnameRecordSet to i
 
 The id of the existing DataDnsCnameRecordSet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/cname_record_set#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/cname_record_set#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -859,7 +861,7 @@ host: str
 
 Host to look up.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/cname_record_set#host DataDnsCnameRecordSet#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/cname_record_set#host | DataDnsCnameRecordSet#host}
 
 ---
 

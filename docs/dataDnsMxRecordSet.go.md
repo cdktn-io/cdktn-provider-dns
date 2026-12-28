@@ -4,7 +4,9 @@
 
 ### DataDnsMxRecordSet <a name="DataDnsMxRecordSet" id="@cdktn/provider-dns.dataDnsMxRecordSet.DataDnsMxRecordSet"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/mx_record_set dns_mx_record_set}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/mx_record_set | dns_mx_record_set}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-dns.dataDnsMxRecordSet.DataDnsMxRecordSet.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataDnsMxRecordSet to impo
 
 The id of the existing DataDnsMxRecordSet that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/mx_record_set#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/mx_record_set#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -753,7 +755,7 @@ Domain *string
 
 Domain to look up.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/mx_record_set#domain DataDnsMxRecordSet#domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/dns/3.6.2/docs/data-sources/mx_record_set#domain | DataDnsMxRecordSet#domain}
 
 ---
 
@@ -773,6 +775,8 @@ import "github.com/cdktn-io/cdktn-provider-dns-go/dns/v14/datadnsmxrecordset"
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataDnsMxRecordSetMxList <a name="DataDnsMxRecordSetMxList" id="@cdktn/provider-dns.dataDnsMxRecordSet.DataDnsMxRecordSetMxList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-dns.dataDnsMxRecordSet.DataDnsMxRecordSetMxList.Initializer"></a>
 
@@ -922,6 +926,8 @@ func Fqn() *string
 
 
 ### DataDnsMxRecordSetMxOutputReference <a name="DataDnsMxRecordSetMxOutputReference" id="@cdktn/provider-dns.dataDnsMxRecordSet.DataDnsMxRecordSetMxOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-dns.dataDnsMxRecordSet.DataDnsMxRecordSetMxOutputReference.Initializer"></a>
 
